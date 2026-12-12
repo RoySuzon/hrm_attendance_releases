@@ -4,9 +4,9 @@
 
 ### HRM Attendance Application — Official Android Releases
 
-![Version](https://img.shields.io/badge/version-1.0.0%2B13-2ea44f?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0.0%2B15-2ea44f?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Updated](https://img.shields.io/badge/updated-2026-12-08-1f6feb?style=for-the-badge)
+![Updated](https://img.shields.io/badge/updated-2026-12-12-1f6feb?style=for-the-badge)
 
 </div>
 
@@ -14,13 +14,13 @@
 
 ## ⬇️ Download
 
-### **[📥 Download Latest APK (v1.0.0+13)](https://github.com/RoySuzon/hrm_attendance_releases/releases/latest/download/ShampanAttendance_latest.apk)**
+### **[📥 Download Latest APK (v1.0.0+15)](https://github.com/RoySuzon/hrm_attendance_releases/releases/latest/download/ShampanAttendance_latest.apk)**
 
 |  |  |
 | --- | --- |
-| **Latest version** | `1.0.0+13` |
-| **File** | `HRM_1.0.0-13.apk` |
-| **Released** | 2026-12-08 |
+| **Latest version** | `1.0.0+15` |
+| **File** | `HRM_1.0.0-15.apk` |
+| **Released** | 2026-12-12 |
 | **Architectures** | `arm64-v8a`, `armeabi-v7a`, `x86_64` (phones + emulators) |
 
 > You can always get the newest build from the **[Releases page](https://github.com/RoySuzon/hrm_attendance_releases/releases/latest)**.
